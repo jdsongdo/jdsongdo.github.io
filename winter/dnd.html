@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>존듀이 겨울 스토리텔링 특강</title>
+<meta name="claude:search" content="영어 학원의 겨울 방학 특강 안내 페이지로, 원어민 선생님과 함께 롤플레잉 게임 형식으로 영어 모험 이야기를 만드는 수업을 학부모에게 소개합니다. 수업 방식, 13회 진행 흐름, 숙제와 캐릭터 저널, 일정 달력, 자주 묻는 질문을 담았습니다. 짙은 숲빛 청록과 양피지색, 금색 주사위 장식의 판타지 모험 분위기입니다.">
+<meta name="description" content="Ms. Avery와 영어로 함께 만드는 모험 이야기. 1/12~2/25 화·목 오후 1:30, 13회, 6~8명 소수 정예.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=EB+Garamond:ital,wght@0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--pine:#0f2e36;--deep:#081c22;--gold:#d4af6a;--teal:light-dark(#2b6e78,#8fc8cf);
+--bg:light-dark(#f6f1e4,#0b2027);--paper:light-dark(#fffdf7,#12303a);--ink:light-dark(#1d1b16,#eef1ee);--mute:light-dark(#5e5a50,#a9bcbd);
+--title:light-dark(#0f2e36,#f3ead4);--soft:light-dark(#ece3cc,#1a3d48);--line:light-dark(rgba(15,46,54,.12),rgba(255,255,255,.12))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip;word-break:keep-all;padding-bottom:84px}
+.in{max-width:720px;margin:0 auto}
+.band{padding:64px 20px}
+.white{background:var(--paper)}
+.dark{background:var(--pine);color:rgba(255,255,255,.85)}
+h1,h2{font-family:"Gowun Batang",Georgia,serif;letter-spacing:-.02em;font-weight:700}
+h1{font-size:clamp(32px,8vw,50px);line-height:1.15;margin:0 0 18px;color:#fff}
+h2{font-size:clamp(24px,5.5vw,32px);line-height:1.35;margin:0 0 22px;color:var(--title)}
+.dark h2{color:#fff}
+h3{font-size:19px;margin:0 0 6px;color:var(--title)}
+p{margin:0 0 12px}
+.en{font-family:"EB Garamond",Georgia,serif;font-style:italic;color:var(--teal);font-size:18px;margin:0 0 6px}
+.dark .en,header .en,footer .en{color:var(--gold)}
+.nb{white-space:nowrap}
+.tbd{background:light-dark(#fff1b8,#5a4a12);color:inherit;border-radius:3px;padding:0 4px;font-weight:600}
+header{position:relative;overflow:hidden;background:linear-gradient(180deg,#081c22 0%,#0f2e36 60%,#1d4f58 100%);color:#fff;padding:48px 20px 0}
+header .in{position:relative;z-index:1}
+.brand{font-size:14px;letter-spacing:.02em;color:rgba(255,255,255,.7);margin:0 0 18px}
+.rule{width:40px;height:1px;background:rgba(212,175,106,.6);margin:0 0 20px}
+.lead{font-size:17.5px;color:rgba(255,255,255,.85);margin:0 0 26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 20px}
+@media(max-width:560px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.facts div{border:1px solid rgba(212,175,106,.35);background:rgba(212,175,106,.08);border-radius:6px;padding:12px}
+.facts b{display:block;font-size:22px;color:var(--gold);line-height:1.2}
+.facts span{font-size:13px;color:rgba(255,255,255,.75)}
+.meta{color:rgba(255,255,255,.85);margin:0 0 6px}
+.cta{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;min-height:54px;border-radius:4px;background:linear-gradient(135deg,#f3e3bd,#d4af6a);color:#081c22;font-weight:700;font-size:17px;text-decoration:none;margin-top:20px;padding:6px 16px;text-align:center}
+.cta:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #d4af6a;outline-offset:2px}
+.cta.float{position:fixed;left:16px;right:16px;bottom:12px;max-width:688px;margin:0 auto;box-shadow:0 8px 24px rgba(8,28,34,.45);z-index:5}
+.scene{display:block;width:100%;height:auto;margin-top:28px}
+.loop{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:560px){.loop{grid-template-columns:minmax(0,1fr)}}
+.loop li{background:var(--paper);border-radius:8px;padding:18px;margin:0;border-top:3px solid var(--gold)}
+.loop strong{display:block;color:var(--title);font-size:17px;margin-bottom:4px}
+.loop p{font-size:15.5px;margin:0;color:var(--mute)}
+.quote{border-left:3px solid var(--gold);background:var(--soft);padding:16px 18px;border-radius:0 6px 6px 0;margin:0}
+.quote b{color:var(--title)}
+.journey{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.journey li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);margin:0}
+.journey li:last-child{border:0}
+.journey .d{font-family:"EB Garamond",serif;font-weight:600;color:var(--gold);font-size:17px;line-height:1.5}
+.journey strong{display:block;color:#fff}
+.journey span{font-size:15.5px}
+.journey .act{display:inline-block;font-size:12.5px;border:1px solid rgba(212,175,106,.5);color:var(--gold);border-radius:20px;padding:0 9px;margin-left:6px;vertical-align:2px}
+.journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:18px}
+.journal div{background:var(--bg);border-radius:8px;padding:16px 18px}
+.journal strong{display:block;color:var(--title)}
+.journal p{font-size:15.5px;margin:4px 0 0;color:var(--mute)}
+.gain{display:grid;gap:10px}
+.gain div{background:var(--pine);color:rgba(255,255,255,.82);border-radius:8px;padding:20px 22px}
+.gain strong{display:block;color:#fff;font-size:17px;margin-bottom:4px}
+.gain em{font-style:normal;color:var(--gold)}
+.who{background:linear-gradient(135deg,#fbf6ea 0%,#efe2c2 60%,#e3cf9e 100%);color:#081c22;border-radius:8px;padding:24px}
+.who .role{font-size:14px;font-weight:700;color:rgba(8,28,34,.6);margin:0 0 4px}
+.who .nm{font-family:"EB Garamond",serif;font-size:38px;font-weight:600;line-height:1.1;margin:0 0 12px}
+.who p{margin:0}
+.cal{background:#fffdf7;color:#1a1a1a;border-radius:8px;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:0 0 20px;border:1px solid var(--line)}
+.mo h3{font-size:16px;margin:0 0 8px;color:#0f2e36}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center;font-size:13px}
+.grid i{font-style:normal;color:#9a968a}
+.grid span{aspect-ratio:1;display:grid;place-items:center;border-radius:4px;color:#a8a598}
+.grid span.c{background:#0f2e36;color:#fff;font-weight:700}
+.grid span.c2{background:#d4af6a;color:#081c22;font-weight:700}
+.grid span.h{background:#ece9e0;color:#7a776c;text-decoration:line-through}
+.legend{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#555;margin:0}
+.legend b{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+.sched{width:100%;border-collapse:collapse}
+.sched td{padding:14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.sched td:first-child{width:6.5em;color:var(--title);font-weight:600}
+.sched tr:last-child td{border:0}
+.sched a{color:var(--title);font-weight:700}
+.mute{color:var(--mute);font-size:15px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;color:var(--title);min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"EB Garamond",serif;font-size:26px;color:var(--teal);flex:none}
+details[open] summary::after{content:"−"}
+details p{font-size:16px;color:var(--mute)}
+footer{background:linear-gradient(180deg,#0f2e36,#081c22);color:#fff;text-align:center;padding:56px 20px 40px}
+footer .big{font-size:22px;font-weight:700;margin:0 0 6px}
+footer .num{font-size:28px;font-weight:700;color:var(--gold);margin:14px 0 0}
+footer a{color:inherit;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.die{animation:bob 5s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes bob{50%{transform:translateY(-6px) rotate(6deg)}}}
+.why-f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 22px}
+.why-f div{background:var(--pine);color:rgba(255,255,255,.8);border-radius:8px;padding:14px;font-size:14px}
+.why-f b{display:block;white-space:nowrap;font-family:"EB Garamond",serif;font-size:clamp(22px,6vw,30px);color:var(--gold);line-height:1.1}
+.why{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.why li{background:var(--bg);border-radius:8px;padding:18px;margin:0}
+.why strong{display:block;color:var(--title);margin-bottom:4px}
+.why p{font-size:15.5px;margin:0;color:var(--mute)}
+</style>
+</head>
+<body>
+<div style="background:#0b1633;padding:10px 20px;font:14.5px/1.4 Pretendard,'Apple SD Gothic Neo',sans-serif"><div style="max-width:720px;margin:0 auto;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><a href="index.html#classes" style="color:#cfe6f7;text-decoration:none;min-height:32px;display:inline-flex;align-items:center">‹ 겨울 특강 전체 보기</a><a href="tel:01022447010" style="color:#cfe6f7;text-decoration:none;min-height:32px;display:inline-flex;align-items:center">010-2244-7010</a></div></div>
+<header>
+<div class="in">
+<p class="brand">존듀이 | JOHN DEWEY ACADEMY</p>
+<p class="en">2027 Winter Storytelling Quest · with Ms. Avery</p>
+<div class="rule"></div>
+<h1>영어로 함께 만드는<br>모험 이야기</h1>
+<p class="lead">내 캐릭터를 만들고, 낯선 세계를 탐험하고, 친구들과 힘을 모아 문제를 풉니다. 이야기 속에서 영어로 생각하고 말하고 쓰는 13번의 겨울 모험.</p>
+<div class="facts">
+<div><b>13회</b><span>스토리 세션</span></div>
+<div><b>6~8명</b><span>소수 그룹</span></div>
+<div><b>예비초5~6</b><span>수강 대상</span></div>
+<div><b>13편</b><span>영어 문단 쓰기</span></div>
+</div>
+<p class="meta"><span class="nb">1.12(화) – 2.25(목)</span> · 화·목 <span class="nb">오후 1:30 – 2:30</span> · 현장수업</p>
+<p class="meta" style="margin-top:14px"><b style="color:var(--gold);font-size:24px">29만원</b> <span class="nb">12/28(월)까지 얼리버드</span> · 정상가 32만원 · 교재비 별도</p>
+<a class="cta" href="http://pf.kakao.com/_ZxobnG/chat" target="_blank" rel="noopener">카카오톡 채널로 신청하기</a>
+<p style="font-size:14.5px;color:rgba(255,255,255,.8);margin:10px 0 0;text-align:center">12/28(월)까지 카카오톡 채널로 <b>이름·학년·원하는 특강</b>을 꼭 적어 보내 주세요 · <span class="nb">문의 <a href="tel:01022447010" style="color:inherit">010-2244-7010</a></span></p>
+</div>
+<svg class="scene" viewBox="0 0 720 220" aria-hidden="true">
+<defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d7f88"/><stop offset="1" stop-color="#1d4f58"/></linearGradient></defs>
+<path d="M0 150 L80 95 L140 130 L230 60 L320 125 L400 80 L480 130 L560 70 L640 120 L720 90 V220 H0Z" fill="url(#m1)" opacity=".55"/>
+<path d="M0 185 L60 160 L120 175 L200 140 L290 178 L370 150 L450 182 L540 145 L620 172 L720 150 V220 H0Z" fill="#0f2e36"/>
+<g fill="#08241b" opacity=".9"><path d="M90 190 l12-40 12 40z"/><path d="M110 192 l9-30 9 30z"/><path d="M600 190 l12-44 12 44z"/><path d="M624 192 l9-30 9 30z"/><path d="M330 196 l10-34 10 34z"/></g>
+<g class="die" transform="translate(500 18)">
+<polygon points="50,0 95,26 95,78 50,104 5,78 5,26" fill="#d4af6a" stroke="#f3e3bd" stroke-width="2"/>
+<polygon points="50,14 82,68 18,68" fill="#e6c88c" stroke="#8a6a2e" stroke-width="1.5"/>
+<g stroke="#8a6a2e" stroke-width="1.5" fill="none"><path d="M50 0 50 14M95 26 50 14M5 26 50 14M95 26 82 68M5 26 18 68M95 78 82 68M5 78 18 68M50 104 82 68M50 104 18 68"/></g>
+<text x="50" y="56" text-anchor="middle" font-family="EB Garamond,Georgia,serif" font-weight="600" font-size="22" fill="#081c22">20</text>
+</g>
+<g fill="#f3e3bd"><circle cx="120" cy="30" r="1.6"/><circle cx="210" cy="18" r="1.2"/><circle cx="300" cy="40" r="1.4"/><circle cx="660" cy="24" r="1.3"/><circle cx="40" cy="60" r="1.1"/><circle cx="420" cy="26" r="1"/></g>
+</svg>
+</header>
+
+<main>
+<section class="band"><div class="in"><p class="en">What is this class?</p>
+<h2>주사위를 굴리며, 이야기를 함께 씁니다</h2>
+<p>세계적으로 사랑받는 롤플레잉 게임 <b>Dungeons &amp; Dragons(D&amp;D)</b> 방식으로 진행하는 그룹 스토리텔링 수업입니다. 선생님이 이야기의 세계를 펼치면, 학생들은 각자 만든 캐릭터가 되어 장면마다 무엇을 할지 영어로 정하고 함께 이야기를 이어 갑니다.</p>
+<ul class="loop">
+<li><strong>캐릭터 만들기</strong><p>이름, 성격, 배경 이야기까지 나만의 캐릭터를 만들어 저널에 기록합니다.</p></li>
+<li><strong>세계 탐험</strong><p>새로운 장소와 인물을 만나며 나중에 쓸 단서를 노트에 적습니다.</p></li>
+<li><strong>함께 문제 해결</strong><p>모은 단서로 친구들과 의견을 나누고 해결책을 시험해 봅니다.</p></li>
+</ul>
+<p class="quote"><b>정답을 맞히는 수업이 아니라, 이야기를 만들어 가는 수업입니다.</b> 아이가 직접 선택하고 설명해야 이야기가 움직이기 때문에, 영어로 말하고 쓸 이유가 자연스럽게 생깁니다.</p>
+</div></section>
+
+<section class="band white"><div class="in"><p class="en">Why D&amp;D?</p>
+<h2>왜 D&amp;D일까요?</h2>
+<div class="why-f">
+<div><b>1974</b>미국에서 처음 만들어진 테이블 롤플레잉 게임</div>
+<div><b>50년</b>2024년 50주년을 맞은 대표 스토리 게임</div>
+<div><b>5천만+</b>제작사가 밝힌 누적 플레이어 수</div>
+</div>
+<p>보드도 화면도 없이 대화로 진행합니다. 진행자가 장면을 말로 그려 주면, 플레이어는 캐릭터로서 무엇을 할지 말하고 주사위로 결과를 정합니다. 정해진 결말이 없어, 아이들의 선택이 곧 이야기가 됩니다. 해외에서는 이런 특성을 살려 교실과 어학 프로그램에서도 쓰이고 있습니다.</p>
+<ul class="why">
+<li><strong>목적이 있는 읽기</strong><p>캐릭터가 성공하려면 정보를 찾아 읽어야 해서, 아이들이 스스로 꼼꼼히 읽고 노트한다고 교사들은 말합니다.</p></li>
+<li><strong>부담 없는 영어 말하기</strong><p>성적이 걸린 발표가 아니라 놀이라서, 영어 학습자들이 긴장을 덜고 즉흥적으로 문장을 만들어 말한다는 어학원 경험이 있습니다.</p></li>
+<li><strong>캐릭터로 쓰는 글</strong><p>캐릭터 묘사와 배경 이야기 쓰기는 많은 교실에서 D&amp;D 수업의 첫 쓰기 활동으로 쓰입니다.</p></li>
+<li><strong>협력과 자신감</strong><p>서로 다른 능력을 합쳐야 문제가 풀립니다. 조용하던 아이가 게임 테이블에서는 적극적으로 의견을 낸다는 교사들의 이야기도 많습니다.</p></li>
+</ul>
+<p class="mute" style="margin-top:14px">해외 교사와 어학원의 수업 사례를 정리한 내용입니다.</p>
+</div></section>
+
+<section class="band dark"><div class="in"><p class="en">The quest, session by session</p>
+<h2>13회, 두 개의 모험</h2>
+<ol class="journey" id="journey"></ol>
+<p class="mute" style="color:rgba(255,255,255,.6);margin-top:14px">Ms. Avery 선생님의 수업 계획서를 바탕으로 정리했습니다.</p>
+</div></section>
+
+<section class="band white"><div class="in"><p class="en">Notes &amp; writing</p>
+<h2>매 수업 후, 영어 한 문단</h2>
+<p>숙제는 다음 수업 전까지 <b>그날 세션을 한 문단으로 요약</b>해 오는 것입니다. 첫 수업 뒤에는 캐릭터를 완성하고, 게임에서 기대하는 점을 한 문단으로 씁니다. 13회 동안 자기 경험을 영어 문단으로 정리하는 연습이 꾸준히 쌓입니다.</p>
+<h3 style="margin-top:26px">나만의 Character Journal</h3>
+<p>학생마다 캐릭터 저널을 한 권씩 쓰며, 모험의 모든 기록을 여기에 남깁니다.</p>
+<div class="journal" id="journal"></div>
+</div></section>
+
+<section class="band"><div class="in"><p class="en">What stays after the quest</p>
+<h2>모험이 끝나면 아이에게 남는 것</h2>
+<div class="gain">
+<div><strong>목적이 있는 영어 말하기</strong>캐릭터로서 무엇을 할지 정하고 친구들을 설득하려면, <em>스스로 영어 문장을 꺼내야</em> 합니다.</div>
+<div><strong>요약하는 쓰기 습관</strong>그날 일어난 일을 한 문단으로 정리하는 숙제를 13회 이어 갑니다.</div>
+<div><strong>기록하고 활용하는 힘</strong>탐험하며 적은 노트를 다시 꺼내 문제를 푸는 데 씁니다.</div>
+<div><strong>이야기를 읽는 눈</strong>긴 줄거리 속에서 앞의 사건이 뒤와 어떻게 이어지는지, <em>상징과 주제</em> 같은 문학 요소를 직접 겪어 봅니다.</div>
+<div><strong>함께 해결하는 경험</strong>6~8명이 한 팀이 되어 의견을 모으고 해결책을 시험합니다.</div>
+</div>
+</div></section>
+
+<section class="band white"><div class="in"><p class="en">Your Game Master</p>
+<h2>이야기를 이끄는 선생님</h2>
+<div class="who"><p class="role">수업 진행</p><p class="nm">Ms. Avery</p>
+<ul style="margin:0;padding-left:1.2em"><li>Syracuse University 영문학·영어교육 복수전공, MFA Creative Writing 석사</li><li>미국 공립학교 정교사 출신, 경력 10년</li><li>아마존 베스트셀러 작가</li><li>Novel·Creative Writing·Debate 전문</li></ul></div>
+</div></section>
+
+<section class="band"><div class="in"><p class="en">Schedule &amp; Admission</p>
+<h2>일정과 신청 안내</h2>
+<div class="cal" id="cal" aria-label="수업 달력"></div>
+<table class="sched">
+<tr><td>대상</td><td>예비초5 ~ 6 · 정원 6~8명</td></tr>
+<tr><td>수업 형태</td><td>현장수업 (학원 대면 수업)</td></tr>
+<tr><td>기간</td><td><span class="nb">2027년 1월 12일(화)</span> ~ <span class="nb">2월 25일(목)</span></td></tr>
+<tr><td>시간</td><td>매주 화·목 <span class="nb">오후 1:30 ~ 2:30</span>, 총 13회</td></tr>
+<tr><td>수업 날짜</td><td><b>모험 1</b> 1/12, 14, 19, 21, 26, 28, 2/2, 4<br><b>모험 2</b> 2/11, 16, 18, 23, 25</td></tr>
+<tr><td>휴강</td><td>설 연휴 <span class="nb">2/9(화)</span></td></tr>
+<tr><td>수강료</td><td><b>얼리버드 29만원</b> (<span class="nb">12/28(월)까지</span> 신청 시)<br>정상가 32만원 (13회)</td></tr>
+<tr><td>교재비</td><td>원비와 별도로 안내해 드립니다.</td></tr>
+<tr><td>복수 수강</td><td>어떤 특강이든 두 개 이상 들으면 총액에서 10% 할인 (얼리버드 원비에도 적용)</td></tr>
+<tr><td>형제자매</td><td>함께 들으면 아이마다 1만 원씩 할인</td></tr>
+<tr><td>신청 방법</td><td><b>12/28(월)까지</b> <a href="http://pf.kakao.com/_ZxobnG/chat" target="_blank" rel="noopener">카카오톡 채널</a>로 <b>이름·학년·원하는 특강</b>을 꼭 적어 보내 주세요. 이 기간 신청은 얼리버드 원비가 적용되고, 결제는 원비 안내 문자를 받은 뒤 개강 전까지입니다.<br>문의 전화 <a class="nb" href="tel:01022447010">010-2244-7010</a></td></tr>
+</table>
+<p class="mute" style="margin-top:10px">일정은 학원 사정에 따라 변경될 수 있습니다.</p>
+</div></section>
+
+<section class="band white"><div class="in"><p class="en">Questions from parents</p>
+<h2>자주 묻는 질문</h2>
+<details><summary>게임을 해 본 적이 없어도 되나요?</summary><p>네. 첫 수업에서 게임의 규칙과 진행 방식을 배우고, 그 시간에 캐릭터를 함께 만듭니다.</p></details>
+<details><summary>게임만 하다 끝나지 않나요?</summary><p>매 수업 뒤 그날 세션을 영어 한 문단으로 요약하는 숙제가 있고, 수업 중에는 탐험 내용을 노트에 기록해 문제 해결에 다시 씁니다. 게임은 영어로 말하고 쓰게 만드는 틀입니다.</p></details>
+<details><summary>우리 아이 영어 수준에 맞을까요?</summary><p>예비초5~6 학생을 위한 수업입니다. 맞을지 고민되시면 학원으로 상담해 주세요.</p></details>
+<details><summary>몇 명이 함께 듣나요?</summary><p>6~8명이 한 그룹으로 하나의 이야기를 함께 만듭니다.</p></details>
+<details><summary>설 연휴에는 어떻게 되나요?</summary><p>2/9(화)는 휴강이고, 2/11(목)부터 두 번째 모험이 시작됩니다.</p></details>
+<details><summary>수강료는 얼마인가요?</summary><p>정상가 32만원(13회)이며, 12/28(월)까지 신청하시면 얼리버드 가격 29만원입니다. 교재비는 별도이고, 어떤 특강이든 두 개 이상 들으면 총액에서 10% 할인됩니다(얼리버드 원비에도 적용). 형제자매가 함께 들으면 아이마다 1만 원씩 할인해 드립니다.</p></details>
+<details><summary>빠지는 날은 보강해 주나요?</summary><p>학원 사정으로 쉬는 날은 꼭 보강합니다. 개인 사정으로 빠지실 때는 미리 말씀해 주시면 협의해서 최대한 보강해 드립니다.</p></details>\n<details><summary>환불은 어떻게 되나요?</summary><p>학원법 기준에 따라 환불해 드립니다.</p></details>
+<details><summary>어떻게 신청하나요?</summary><p>12/28(월)까지 카카오톡 채널(존듀이)로 이름, 학년, 원하는 특강을 꼭 적어 보내 주세요. 이 기간에 신청하시면 얼리버드 원비가 적용되고, 결제는 원비 안내 문자를 받으신 뒤 개강 전까지 해 주시면 됩니다.</p></details>
+</div></section>
+</main>
+
+<footer><div class="in">
+<p class="brand" style="color:rgba(255,255,255,.7)">존듀이 | JOHN DEWEY ACADEMY</p>
+<p class="en">Read. Think. Present.</p>
+<p class="big">이번 겨울, 영어로 써 내려가는 모험</p>
+<p style="color:rgba(255,255,255,.75);margin:0">신청과 상담은 학원으로 연락 주세요</p>
+<div style="max-width:420px;margin:18px auto 0"><a class="cta" href="http://pf.kakao.com/_ZxobnG/chat" target="_blank" rel="noopener">카카오톡 채널로 신청하기</a></div>
+<p style="margin:14px 0 0;color:rgba(255,255,255,.7)">12/28(월)까지 카카오톡 채널로 <b>이름·학년·원하는 특강</b>을 꼭 적어 보내 주세요<br>문의 <a href="tel:01022447010" style="color:inherit">010-2244-7010</a></p>
+</div></footer>
+<a class="cta float" href="http://pf.kakao.com/_ZxobnG/chat" target="_blank" rel="noopener">카카오톡 채널로 신청하기</a>
+
+<script>
+{
+const J=[
+['1/12','시작','규칙 익히기 · 캐릭터 만들기','게임의 규칙과 진행 방식을 배우고, 내 캐릭터를 만들어 저널에 기록을 시작합니다.'],
+['1/14','모험 1','탐험 ①','배경과 등장인물을 관찰하며, 나중에 문제를 풀 때 쓸 내용을 노트에 적습니다.'],
+['1/19','모험 1','탐험 ②','탐험을 이어 가며 단서를 모읍니다.'],
+['1/21','모험 1','문제 발견','적어 둔 노트로 문제를 찾고, 더 큰 이야기의 줄기를 맞춰 갑니다.'],
+['1/26','모험 1','문제 해결 ①','이야기를 이어 붙이며 상징과 주제 같은 문학 요소를 직접 겪어 봅니다.'],
+['1/28','모험 1','문제 해결 ②','긴 줄거리 속에서 앞의 사건이 뒤와 어떻게 이어지는지 경험합니다.'],
+['2/2','모험 1','해결책 시험 ①','함께 해결책을 시도하며 이야기의 문제를 풀어 갑니다.'],
+['2/4','모험 1','해결책 시험 ②','첫 번째 모험을 마무리합니다.'],
+['2/11','모험 2','확장 ①','큰 문제는 해결됐지만, 아직 알아내고 고쳐야 할 것이 남아 있습니다.'],
+['2/16','모험 2','확장 ②','새로운 문제를 어떻게 풀지 함께 궁리합니다.'],
+['2/18','모험 2','문제 해결','노트를 활용해 새로운 문제를 풉니다.'],
+['2/23','모험 2','해결책 시험','더 어려워진 문제에 여러 해결책을 시도합니다.'],
+['2/25','마지막 날','축하','13회 동안 함께 이룬 모험을 축하합니다.']];
+document.getElementById('journey').innerHTML=J.map(([d,a,t,s])=>`<li><span class="d">${d}</span><div><strong>${t}<span class="act">${a}</span></strong><span>${s}</span></div></li>`).join('');
+const N=[['캐릭터 시트','이름, 종족, 직업, 능력치와 기술'],['성격과 배경 이야기','성격, 신념, 약점, 소중한 관계, 캐릭터의 과거'],['장소와 인물 기록','탐험한 장소와 중요한 인물(NPC) 메모'],['세션 노트','할 일, 얻은 보물, 만난 인물과 몬스터']];
+document.getElementById('journal').innerHTML=N.map(([t,p])=>`<div><strong>${t}</strong><p>${p}</p></div>`).join('');
+const cls=[[0,12],[0,14],[0,19],[0,21],[0,26],[0,28],[1,2],[1,4],[1,11],[1,16],[1,18],[1,23],[1,25]],hol=[[1,9]];
+const has=(a,m,d)=>a.findIndex(([x,y])=>x===m&&y===d);
+let html='';
+for(let m=0;m<2;m++){
+ const first=new Date(2027,m,1).getDay(),days=new Date(2027,m+1,0).getDate();
+ let g='일월화수목금토'.split('').map(d=>`<i>${d}</i>`).join('')+'<span></span>'.repeat(first);
+ for(let d=1;d<=days;d++){const k=has(cls,m,d);g+=k>=0?`<span class="c${k>=8?' c2':''}" title="${k+1}회차">${d}</span>`:has(hol,m,d)>=0?`<span class="h">${d}</span>`:`<span>${d}</span>`}
+ html+=`<div class="mo"><h3>2027년 ${m+1}월</h3><div class="grid">${g}</div></div>`;
+}
+html+='<p class="legend"><span><b style="background:#0f2e36"></b>모험 1 · 8회</span><span><b style="background:#d4af6a"></b>모험 2 · 5회</span><span><b style="background:#ece9e0"></b>설 연휴 휴강</span></p>';
+document.getElementById('cal').innerHTML=html;
+}
+</script>
+</body>
+</html>
